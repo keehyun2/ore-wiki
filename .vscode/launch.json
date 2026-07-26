@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Quartz Build",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/quartz/bootstrap-cli.mjs",
+      "args": ["build"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Quartz Serve (Dev)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/quartz/bootstrap-cli.mjs",
+      "args": ["build", "--serve"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}

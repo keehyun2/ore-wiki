@@ -4,7 +4,7 @@ AI 및 금융 관련 지식을 정리하는 위키입니다. Quartz 기반의 �
 
 ## Live Site
 
-https://my-ai-wiki.netlify.app
+https://ore-wiki.netlify.app
 
 ## 로컬 개발
 
@@ -38,7 +38,7 @@ http://localhost:8080에서 접속할 수 있습니다.
 ## 프로젝트 구조
 
 ```
-my-ai-wiki/
+ore-wiki/
 ├── content/           # 위키 컨텐츠 (마크다운)
 │   ├── concepts/      # 개념 페이지 (여러 문서를 종합)
 │   ├── explorations/  # 탐색 페이지 (분석, 비교 결과)
@@ -67,7 +67,7 @@ my-ai-wiki/
 
 1. Netlify가 `npm run build` 실행
 2. `public/` 폴더 배포
-3. https://my-ai-wiki.netlify.app 업데이트
+3. https://ore-wiki.netlify.app 업데이트
 
 ### 수동 배포
 
