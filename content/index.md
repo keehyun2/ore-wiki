@@ -1,3 +1,7 @@
+---
+title: ore-wiki
+---
+
 # Knowledge Base Index
 
 ## Glossary
