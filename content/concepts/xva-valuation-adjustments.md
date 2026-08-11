@@ -1,4 +1,5 @@
 ---
+title: XVA 가치조정
 sources: [summaries/userguide.md]
 brief: XVA는 파생상품 가치조정으로 CVA, DVA, FVA, COLVA, MVA 등을 포함한다.
 ---

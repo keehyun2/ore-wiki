@@ -1,4 +1,5 @@
 ---
+title: 거래 컴포넌트
 sources: [summaries/products.md]
 brief: ORE에서 상품 정의에 사용하는 재사용 가능한 XML 컴포넌트 요소들
 ---

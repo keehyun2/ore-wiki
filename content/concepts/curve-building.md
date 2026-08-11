@@ -1,4 +1,5 @@
 ---
+title: 곡선 구축
 sources: [summaries/products.md]
 brief: ORE에서 수익률 곡선, 디폴트 곡선, FX/인플레이션/주식 곡선 등 다양한 기간구조를 구축하는 방법
 ---

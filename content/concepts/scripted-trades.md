@@ -1,4 +1,5 @@
 ---
+title: 스크립트 거래
 sources: [summaries/products.md]
 brief: ORE의 스크립트 프레임워크를 사용한 사용자 정의 페이오프 상품 정의
 ---

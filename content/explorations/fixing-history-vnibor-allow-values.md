@@ -1,4 +1,5 @@
 ---
+title: VNIBOR Fixing 등록법
 query: "fixing history 에 VNIBOR 은 allow values 에 없어서 에러나는데 따로직접등록하는 방법이 있나요?  "
 ---
 

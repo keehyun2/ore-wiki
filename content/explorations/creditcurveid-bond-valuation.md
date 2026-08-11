@@ -1,4 +1,5 @@
 ---
+title: 신용리스크와 Bond 평가
 query: "CreditCurveId 에 대해서 설명해주세요. 고정금리 bond 를 평가할때 CreditCurveId 를 공란으로 평가했는데 이건 무위험 으로 평가하는 의미 같은데 신용도를 같이 포함해서 평가하는 방법은?"
 ---
 

@@ -1,3 +1,7 @@
+---
+title: 운영 로그
+---
+
 # Operations Log
 
 ## [2026-05-18 17:37:45] ingest | userguide.pdf

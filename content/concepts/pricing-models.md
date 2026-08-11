@@ -1,4 +1,5 @@
 ---
+title: 가격결정 모델
 sources: [summaries/products.md]
 brief: "ORE에서 사용하는 옵션 및 파생상품 가격결정 모델: Black, SABR, LGM, Hull-White 등"
 ---

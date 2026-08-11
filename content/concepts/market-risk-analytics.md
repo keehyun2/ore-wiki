@@ -1,4 +1,5 @@
 ---
+title: 시장 리스크 분석
 sources: [summaries/userguide.md]
 brief: "ORE의 시장 리스크 분석: 민감도, VaR, 스트레스 테스트, P&L 설명"
 ---
