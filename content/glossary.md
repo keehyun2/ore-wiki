@@ -10,13 +10,13 @@ Technical terms used across ORE concepts and explorations, organized by category
 
 ## Categories
 
-- [Curve Building](#curve-building) / [곡선 구축](#curve-building)
-- [Risk Analytics](#risk-analytics) / [리스크 분석](#risk-analytics)
-- [Pricing Models](#pricing-models) / [가격결정 모델](#pricing-models)
-- [Bond Valuation](#bond-valuation) / [채권 평가](#bond-valuation)
-- [XVA Adjustments](#xva-adjustments) / [XVA 가치조정](#xva-adjustments)
-- [Monte Carlo](#monte-carlo) / [몬테카를로](#monte-carlo)
-- [Market Data](#market-data) / [마켓 데이터](#market-data)
+- [Curve Building](#curve-building-곡선-구축) / [곡선 구축](#curve-building-곡선-구축)
+- [Risk Analytics](#risk-analytics-리스크-분석) / [리스크 분석](#risk-analytics-리스크-분석)
+- [Pricing Models](#pricing-models-가격결정-모델) / [가격결정 모델](#pricing-models-가격결정-모델)
+- [Bond Valuation](#bond-valuation-채권-평가) / [채권 평가](#bond-valuation-채권-평가)
+- [XVA Adjustments](#xva-adjustments-xva-가치조정) / [XVA 가치조정](#xva-adjustments-xva-가치조정)
+- [Monte Carlo](#monte-carlo-몬테카를로) / [몬테카를로](#monte-carlo-몬테카를로)
+- [Market Data](#market-data-마켓-데이터) / [마켓 데이터](#market-data-마켓-데이터)
 
 ---
 

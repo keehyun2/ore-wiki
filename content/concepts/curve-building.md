@@ -110,7 +110,7 @@ FX 곡선은 커버드 이자율 평가(Covered Interest Rate Parity) 이론에 
 ## 관련 개념
 
 - [[explorations/sources-userguide-json-162-177-yeild-curve]] — 수익률 곡선 설정 상세 가이드
-- [[concepts/bond-valuation]] — 채권 평가에서의 곡선 활용
+- [[glossary#bond-valuation-채권-평가|채권 평가]] — 채권 평가에서의 곡선 활용
 - [[summaries/products]] — 전체 상품 카탈로그
 - [[summaries/userguide]] — ORE 설정 및 사용법
 

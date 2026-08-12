@@ -14,7 +14,7 @@ ORE는 다음과 같은 시장 리스크 분석을 지원합니다:
 
 ### 민감도 분석 (Sensitivity Analysis)
 - **1차 및 2차 도함수** 계산: 할인 곡선, 지수 곡선, FX 현물/변동성, 스왑션 베가, 신용 곡선, 주식, 인플레이션 등 다양한 시장 데이터에 대한 델타, 베가, 감마, 교차 감마를 산출합니다.
-- **Par 도메인 변환**: 제로 금리 민감도를 스왑 금리 등 par 민감도로 변환하기 위해 자코비(Jacobi) 변환을 사용합니다. ([[concepts/par_sensitivity]])
+- **Par 도메인 변환**: 제로 금리 민감도를 스왑 금리 등 par 민감도로 변환하기 위해 자코비(Jacobi) 변환을 사용합니다. ([[glossary#par-domain-conversion-par-도메인-변환|Par 민감도]])
 - **Smile 포함 가격 평가**: ATM 전용과 전체 표면의 두 가지 시장 설정을 지원하여 옵션의 스마일 효과를 반영한 민감도를 계산합니다.
 
 ### 파라미트릭 VaR (Parametric VaR)
@@ -59,11 +59,11 @@ ORE 사용자 가이드에는 다음과 같은 시장 리스크 예제가 포함
 
 ## 관련 개념
 
-- [[concepts/value_at_risk]] (파라미트릭 VaR, 과거 시뮬레이션 VaR)
-- [[concepts/sensitivity_analysis]] (민감도 계산 방법)
-- [[concepts/stress_testing]] (스트레스 시나리오 구성)
-- [[concepts/pnl_explain]] (P&L 기여도 분석)
-- [[concepts/ore_configuration]] (XML 기반 설정 시스템)
+- [[glossary#var-value-at-risk--var-값-위-리스크|VaR]] (파라미트릭 VaR, 과거 시뮬레이션 VaR)
+- [[glossary#sensitivity-analysis-민감도-분석|민감도 분석]] (민감도 계산 방법)
+- [[glossary#stress-testing-스트레스-테스트|스트레스 테스트]] (스트레스 시나리오 구성)
+- [[glossary#pl-explain-손익-설명|P&L Explain]] (P&L 기여도 분석)
+- ORE 설정 (XML 기반 설정 시스템)
 
 ## 활용 가치
 

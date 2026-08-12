@@ -47,13 +47,13 @@ ORE는 몬테카를로 시뮬레이션을 핵심 엔진으로 사용하여 포�
 - **고전적 시뮬레이션**: 미래 모든 시점에서 모든 거래의 NPV를 계산하여 NPV 큐브 생성
 - **AMC**: 조기 행사 가능 상품(버뮤다 스왑션, 멀티레그 옵션 등)의 익스포저 생성을 위해 사용. 회귀 기반 조건부 기대값 추정
 
-AMC 사용 시 LGM 평균회귀를 0으로 설정하고 고차 회귀 다항식을 사용하여 고전적 결과와 일치시켜야 합니다. 관련 개념: [[concepts/american-monte-carlo]]
+AMC 사용 시 LGM 평균회귀를 0으로 설정하고 고차 회귀 다항식을 사용하여 고전적 결과와 일치시켜야 합니다. 관련 개념: [[glossary#amc-american-monte-carlo|AMC]]
 
 ### 측도 선택
 시뮬레이션 측도(LGM, Bank Account, T-Forward)에 따라 최대 익스포저(PFE)가 달라지지만 기대 익스포저(EPE)는 측도 독립적입니다. 장기 시뮬레이션(예: 50년 만기 스왑)에서는 Shift 변환(T-Forward 측도)을 통해 수치적 안정성을 확보합니다.
 
 ### 시나리오 생성
-`scenarioGeneration` 분석 유형은 시뮬레이션 시장의 기본 시나리오를 내보내고, 통계(분포)를 계산합니다. 관련 개념: [[concepts/scenario-analysis]]
+`scenarioGeneration` 분석 유형은 시뮬레이션 시장의 기본 시나리오를 내보내고, 통계(분포)를 계산합니다. 관련 개념: [[glossary#scenario-generation-시나리오-생성|시나리오 생성]]
 
 ## 성능 최적화
 
@@ -62,7 +62,7 @@ ORE는 성능 향상을 위해 다음 기술을 지원합니다:
 - **AAD (Algorithmic Differentiation)**: 민감도 계산 가속 (CVA 민감도: bump & revalue 48초 → AAD 2초)
 - **GPU 병렬화**: 아직 개발 중이지만 AAD와 함께 GPU를 활용한 추가 가속 예정
 
-관련 개념: [[concepts/sensitivity-analysis]], [[concepts/xva]]
+관련 개념: [[glossary#sensitivity-analysis-민감도-분석|민감도 분석]], [[glossary#xva-x-value-adjustment|XVA]]
 
 ## 주요 응용
 

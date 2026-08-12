@@ -36,10 +36,10 @@ ORE는 XVA 자체의 리스크 측정도 지원한다:
 
 ## 관련 개념
 
-- [[concepts/exposure-simulation]] - XVA 계산의 기반이 되는 익스포저 시뮬레이션
-- [[concepts/initial-margin]] - MVA 계산과 관련된 초기증거금
-- [[concepts/netting-set-collateral]] - 담보 모델링과 CSA 조건
-- [[concepts/american-monte-carlo]] - AMC를 활용한 XVA 계산
+- 익스포저 시뮬레이션 - XVA 계산의 기반이 되는 익스포저 시뮬레이션
+- [[glossary#mva-margin-valuation-adjustment|초기증거금(Initial Margin)]] - MVA 계산과 관련된 초기증거금
+- [[glossary#colva-collateral-valuation-adjustment|담보(Collateral)]] - 담보 모델링과 CSA 조건
+- [[glossary#amc-american-monte-carlo|AMC]] - AMC를 활용한 XVA 계산
 - [[summaries/userguide]] - ORE 사용자 가이드 상세 요약
 
 ## 성능 최적화
