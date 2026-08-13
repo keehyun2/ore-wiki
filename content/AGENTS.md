@@ -1,4 +1,4 @@
-# Wiki Schema
+- -# Wiki Schema
 
 ## Directory Structure
 - sources/ — Document content. Short docs as .md, long docs as .json (per-page). Do not modify directly.

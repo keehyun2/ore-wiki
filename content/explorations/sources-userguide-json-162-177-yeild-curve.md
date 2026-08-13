@@ -3,10 +3,6 @@ title: 수익률 곡선 설정 정리
 query: "sources 에 userguide.json 에서 162~177 페이지의 yeild curve 관련해서 정리해주세요"
 ---
 
-먼저 index.md와 userguide의 summary를 확인하겠습니다.summary에서 확인한 바에 따르면, Yield Curves 섹션은 `sources/userguide.json`의 162~177페이지에 해당합니다. 이 내용을 가져오겠습니다.이제 162~177페이지의 내용을 정리하겠습니다.
-
----
-
 ## Yield Curves (curveconfig.xml, 162~177페이지) 정리
 
 `curveconfig.xml`은 ORE에서 포트폴리오 가격결정에 필요한 다양한 기간구조(Term Structure)를 설정하는 단일 설정 파일입니다. 이 파일은 **수익률 곡선(Yield Curves)** 을 비롯해 디폴트 곡선, 인플레이션 곡선, 주식 선물가격 곡선, 다양한 변동성 구조 등을 정의합니다. (p.162)
