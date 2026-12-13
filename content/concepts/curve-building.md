@@ -6,6 +6,16 @@ brief: ORE에서 수익률 곡선, 디폴트 곡선, FX/인플레이션/주식 �
 
 # 곡선 구축 (Curve Building)
 
+> [!summary] 1분 핵심 직관
+> 시장에는 3개월·1년·5년처럼 **띄엄띄엄 떨어진 금리 상품**만 존재합니다. **곡선 구축**은 이 점들에서 [[glossary#bootstrap-methodology|부트스트랩]]으로 만기별 제로금리를 역산하고, 빈 구간을 **보간법**으로 매끄럽게 이어 **연속된 금리 지도([[glossary#discount-curve|할인 곡선]] / [[glossary#index-curve|전망 곡선]])**를 만드는 과정입니다.
+
+## 영상으로 먼저 보기 (1분 15초)
+
+<video controls playsinline preload="metadata" style="width: 100%; border-radius: 10px;">
+  <source src="../assets/curve-building-intro.mp4" type="video/mp4" />
+  브라우저가 비디오 태그를 지원하지 않습니다.
+</video>
+
 ORE는 포트폴리오 가격결정에 필요한 다양한 **기간구조(Term Structure)**를 `curveconfig.xml`을 통해 구축합니다. 이 문서는 곡선 구축의 개념과 ORE에서의 구현 방법을 설명합니다.
 
 ## 곡선 유형
