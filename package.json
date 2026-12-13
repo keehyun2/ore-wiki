@@ -12,9 +12,11 @@
     "url": "https://github.com/jackyzha0/quartz.git"
   },
   "scripts": {
-    "build": "npx quartz build",
-    "serve": "npx quartz build --serve",
-    "preview": "npx quartz build --serve",
+    "build": "node scripts/build-i18n.mjs",
+    "build:ko": "node scripts/build-i18n.mjs --lang ko",
+    "build:en": "node scripts/build-i18n.mjs --lang en",
+    "serve": "node scripts/build-i18n.mjs --serve",
+    "preview": "node scripts/build-i18n.mjs --serve",
     "quartz": "./quartz/bootstrap-cli.mjs",
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",

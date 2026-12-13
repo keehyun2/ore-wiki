@@ -10,9 +10,11 @@ This is a Quartz-based static wiki for organizing AI and financial knowledge. Th
 
 ### Development
 ```bash
-npm install          # Install dependencies (requires Node.js 20+)
-npm run build        # Build to public/ directory
-npm run serve        # Build and serve at http://localhost:8080
+npm install          # Install dependencies (requires Node.js 22+)
+npm run build        # Build all enabled languages into public/<lang>/
+npm run build:ko     # Build Korean only (content/ko -> public/ko)
+npm run build:en     # Build English only (content/en -> public/en)
+npm run serve        # Build all languages and serve at http://localhost:8080
 npm run check        # Typecheck and format check
 npm run format       # Format with Prettier
 ```
@@ -97,17 +99,32 @@ Use the `wiki-page-creator` skill (`/skill wiki-page-creator` or implicit when u
 3. Create page with proper frontmatter and wikilinks
 4. Update `index.md` and `log.md`
 
+## Multi-language Architecture (i18n)
+
+The wiki uses a multi-build Quartz setup with language-prefixed URLs (`/ko/`, `/en/`, and future `/vi/`):
+- `quartz.i18n.ts` — Central language registry (`ko`, `en`, and pre-configured `vi` with `enabled: false`)
+- `scripts/build-i18n.mjs` — Builds each enabled language from `content/<lang>/` into `public/<lang>/` and generates root redirect (`public/index.html` and `public/_redirects`) to `/ko/`
+- `quartz/components/LanguageSwitcher.tsx` — Sidebar language switcher linking equivalent slugs across languages (falling back to `/<lang>/` if a page is not yet translated)
+- `content/sources/`, `content/AGENTS.md`, `content/log.md` — Shared across all languages
+
+### Adding a New Language (e.g., Vietnamese `vi`)
+1. Create `content/vi/` mirroring `content/ko/` (or `content/en/`) with matching filenames/slugs.
+2. In `quartz.i18n.ts`, set `enabled: true` for the `vi` entry (`locale: "vi-VN"`, `label: "Tiếng Việt"`).
+3. Run `npm run build` — `/vi/` will be built automatically and appear in the language switcher.
+
 ## Configuration Files
 
 | File | Purpose |
 |------|---------|
-| `quartz.config.ts` | Quartz settings (theme, plugins, ignore patterns) |
-| `quartz.layout.ts` | Layout configuration |
-| `netlify.toml` | Netlify build settings (Node 20, build command) |
+| `quartz.i18n.ts` | Language definitions, default language, enabled languages |
+| `quartz.config.ts` | Quartz settings (reads active language via `QUARTZ_LANG`) |
+| `quartz.layout.ts` | Layout configuration (includes `LanguageSwitcher`) |
+| `scripts/build-i18n.mjs` | Multi-language build and local preview script |
+| `netlify.toml` | Netlify build settings (Node 22, `npm run build`) |
 | `package.json` | Dependencies and npm scripts |
 
 ### Key Quartz Settings
-- **Locale**: `ko-KR` (Korean)
+- **Locales**: `ko-KR` (`/ko/`), `en-US` (`/en/`), future `vi-VN` (`/vi/`)
 - **Ignored paths**: `private`, `templates`, `.obsidian`, `log.md`, `AGENTS.md`
 - **Theme**: Custom colors for light/dark modes
 - **Plugins**: Table of Contents, LaTeX (katex), Syntax Highlighting, Description

@@ -1,5 +1,8 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
+import { getActiveLanguage, SITE_BASE_URL } from "./quartz.i18n"
+
+const activeLang = getActiveLanguage()
 
 /**
  * Quartz 4 Configuration
@@ -8,15 +11,15 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "ORE Wiki",
+    pageTitle: activeLang.pageTitle,
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
       provider: "plausible",
     },
-    locale: "ko-KR",
-    baseUrl: "quartz.jzhao.xyz",
+    locale: activeLang.locale,
+    baseUrl: `${SITE_BASE_URL}/${activeLang.code}`,
     ignorePatterns: ["private", "templates", ".obsidian", "log.md", "AGENTS.md", "test-sync.md"],
     defaultDateType: "modified",
     theme: {
