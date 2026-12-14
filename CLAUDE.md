@@ -101,8 +101,8 @@ Use the `wiki-page-creator` skill (`/skill wiki-page-creator` or implicit when u
 
 ## Multi-language Architecture (i18n)
 
-The wiki uses a multi-build Quartz setup with language-prefixed URLs (`/ko/`, `/en/`, and future `/vi/`):
-- `quartz.i18n.ts` — Central language registry (`ko`, `en`, and pre-configured `vi` with `enabled: false`)
+The wiki uses a multi-build Quartz setup with language-prefixed URLs (`/ko/`, `/en/`):
+- `quartz.i18n.ts` — Central language registry (`ko`, `en`)
 - `scripts/build-i18n.mjs` — Builds each enabled language from `content/<lang>/` into `public/<lang>/` and generates root redirect (`public/index.html` and `public/_redirects`) to `/ko/`
 - `quartz/components/LanguageSwitcher.tsx` — Sidebar language switcher linking equivalent slugs across languages (falling back to `/<lang>/` if a page is not yet translated)
 - `content/sources/`, `content/AGENTS.md`, `content/log.md` — Shared across all languages
@@ -124,7 +124,7 @@ The wiki uses a multi-build Quartz setup with language-prefixed URLs (`/ko/`, `/
 | `package.json` | Dependencies and npm scripts |
 
 ### Key Quartz Settings
-- **Locales**: `ko-KR` (`/ko/`), `en-US` (`/en/`), future `vi-VN` (`/vi/`)
+- **Locales**: `ko-KR` (`/ko/`), `en-US` (`/en/`)
 - **Ignored paths**: `private`, `templates`, `.obsidian`, `log.md`, `AGENTS.md`
 - **Theme**: Custom colors for light/dark modes
 - **Plugins**: Table of Contents, LaTeX (katex), Syntax Highlighting, Description

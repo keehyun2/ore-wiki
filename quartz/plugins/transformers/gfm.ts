@@ -1,4 +1,5 @@
 import remarkGfm from "remark-gfm"
+import remarkCjkFriendlyGfmStrikethrough from "remark-cjk-friendly-gfm-strikethrough"
 import smartypants from "remark-smartypants"
 import { QuartzTransformerPlugin } from "../types"
 import rehypeSlug from "rehype-slug"
@@ -19,7 +20,9 @@ export const GitHubFlavoredMarkdown: QuartzTransformerPlugin<Partial<Options>> =
   return {
     name: "GitHubFlavoredMarkdown",
     markdownPlugins() {
-      return opts.enableSmartyPants ? [remarkGfm, smartypants] : [remarkGfm]
+      return opts.enableSmartyPants
+        ? [remarkGfm, remarkCjkFriendlyGfmStrikethrough, smartypants]
+        : [remarkGfm, remarkCjkFriendlyGfmStrikethrough]
     },
     htmlPlugins() {
       if (opts.linkHeadings) {

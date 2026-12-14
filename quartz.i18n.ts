@@ -35,14 +35,6 @@ export const LANGUAGES: LanguageConfig[] = [
     pageTitle: "ORE Wiki",
     enabled: true,
   },
-  {
-    code: "vi",
-    locale: "vi-VN",
-    label: "Tiếng Việt",
-    shortLabel: "VI",
-    pageTitle: "ORE Wiki",
-    enabled: false,
-  },
 ]
 
 export const ENABLED_LANGUAGES = LANGUAGES.filter((lang) => lang.enabled)
