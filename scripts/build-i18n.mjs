@@ -75,6 +75,8 @@ function writeRootRedirect(defaultLang, enabledLanguages) {
   <meta charset="utf-8" />
   <meta http-equiv="refresh" content="0; url=/${defaultLang}/" />
   <link rel="canonical" href="/${defaultLang}/" />
+  <link rel="icon" type="image/svg+xml" href="/${defaultLang}/static/icon.svg" />
+  <link rel="icon" href="/favicon.ico" />
   <title>ORE Wiki</title>
   <script>window.location.replace("/${defaultLang}/");</script>
 </head>
@@ -85,6 +87,11 @@ function writeRootRedirect(defaultLang, enabledLanguages) {
 </html>
 `
   fs.writeFileSync(path.join(PUBLIC_DIR, "index.html"), html, "utf-8")
+
+  const defaultFaviconPath = path.join(PUBLIC_DIR, defaultLang, "favicon.ico")
+  if (fs.existsSync(defaultFaviconPath)) {
+    fs.copyFileSync(defaultFaviconPath, path.join(PUBLIC_DIR, "favicon.ico"))
+  }
 
   const redirects = [
     `/  /${defaultLang}/  302`,
