@@ -22,3 +22,17 @@ public/
 
 # Local Netlify folder
 .netlify
+
+# YouTube OAuth credentials & tokens (DO NOT COMMIT)
+client_secret*.json
+.youtube-tokens.json
+
+# Python
+__pycache__/
+
+# Manim render cache (also holds the per-sentence TTS audio and measured timelines)
+scripts/manim/media/
+scripts/manim/frames/
+
+# Remotion render output
+scripts/remotion/out/

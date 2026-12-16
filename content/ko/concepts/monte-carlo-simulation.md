@@ -8,6 +8,16 @@ brief: Monte Carlo simulation in ORE for risk analytics, exposure, and XVA.
 
 ORE는 몬테카를로 시뮬레이션을 핵심 엔진으로 사용하여 포트폴리오 가격 평가, 익스포저 예측, XVA 계산, 시장 리스크 분석을 수행합니다. 시뮬레이션은 [[summaries/userguide]] 문서에 상세히 기술되어 있습니다.
 
+> [!summary] 1분 핵심 직관
+> ORE는 미래 시장을 **수천 개의 경로**로 시뮬레이션하는 **몬테카를로** 엔진을 중심으로 움직입니다. `simulation.xml`의 **Parameters · CrossAssetModel · Market** 세 블록으로 시나리오 시장을 만들고, 그 결과인 **NPV 큐브**에서 [[glossary#epe-expected-positive-exposure--epe-기대-양성-익스포저|EPE]]·[[glossary#pfe-potential-future-exposure--pfe-잠재-미래-익스포저|PFE]] 같은 익스포저와 XVA가 계산됩니다.
+
+## 영상으로 먼저 보기 (1분 36초)
+
+<video controls playsinline preload="metadata" style="width: 100%; border-radius: 10px;">
+  <source src="../assets/monte-carlo-simulation-intro.mp4" type="video/mp4" />
+  브라우저가 비디오 태그를 지원하지 않습니다.
+</video>
+
 ## 시뮬레이션 구성 요소
 
 몬테카를로 시뮬레이션은 `simulation.xml` 파일로 설정되며, 세 가지 주요 블록으로 구성됩니다:
